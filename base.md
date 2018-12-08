@@ -1,4 +1,4 @@
-# Base
+# **[FILE]** base.js
 
 ### The main file where JS code goes. It contains all the structure of the game
 
