@@ -1,5 +1,7 @@
 # **[OBJ]** baseConfig
 
+&nbsp;
+
 ### Base configuration applied on loading game. Change this to change units name, price increment of the builds...
 
 **[PROP]** unitName
