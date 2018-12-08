@@ -31,7 +31,9 @@
 
 **[FILE]** [bootstrap.min.js](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
-    Bootstrap JS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**
+    Bootstrap JS file. It can be deleted if you dont use Bootstrap.
+
+    **Warning: Theme engine uses Bootstrap for interface and themes!**
 
 &nbsp;
 
@@ -39,8 +41,12 @@
 
 **[FILE]** [bootstrap.min.css](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
-    Bootstrap CSS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**
+    Bootstrap CSS file. It can be deleted if you dont use Bootstrap.
+
+    **Warning: Theme engine uses Bootstrap for interface and themes!**
 
 **[FILE]** [fontawesome.css](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use)
 
-    The Font-Awesome CSS file. It can be deleted but **unit Icon uses it**
+    The Font-Awesome CSS file.
+
+    It can be deleted but **unit Icon uses it**
