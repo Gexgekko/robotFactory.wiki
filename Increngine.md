@@ -5,7 +5,7 @@ This is a list of files that work together to make the engine
 ## /
 
 
-**[FILE]** [index.html](indexfile.html)
+**[FILE]** [index.html](index)
 
     The index where the game is displayed.
 
@@ -19,7 +19,7 @@ This is a list of files that work together to make the engine
 
     Bootstrap JS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**
 
-**[FILE]** [base.js](basejs.html)
+**[FILE]** [base.js](base)
 
     The main JS file for the game.
 
