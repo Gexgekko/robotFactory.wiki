@@ -1,1 +1,1 @@
-[Creator](github.com/Gexgekko)
+[Creator](https://github.com/Gexgekko)
