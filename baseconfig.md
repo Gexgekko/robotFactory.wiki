@@ -6,11 +6,13 @@
 
 **[PROP]** unitName
 
-    The display name of the units you get when clicking/per second. In robotFactory the units are called Microchips.
+    The display name of the units you get when clicking/per second.
+
+    In robotFactory the units are called Microchips.
 
 **[PROP]** unitIcon
 
-    The display icon for units. Can be an html inline element or an image or leave empty for no icon.
+    The display icon for units. Usually it's a html inline element.
 
     In robotFactory I use Font-Awesome icon.
 
