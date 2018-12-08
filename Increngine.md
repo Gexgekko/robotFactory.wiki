@@ -8,6 +8,8 @@
   * **[OBJ]** means it's an object. Can be accessed as "objectName".
   * **[PROP]** means it's an object property. Can be accessed as objectName.property, objectName["property"] or objectName[_expression_]
 
+&nbsp;
+
 ## /
 
 
@@ -15,7 +17,13 @@
 
     The index where the game is displayed.
 
+&nbsp;
+
 ## js/
+
+**[FILE]** [base.js](base)
+
+    The main JS file for the game.
 
 **[FILE]** [jquery.min.js](https://api.jquery.com/)
 
@@ -25,11 +33,7 @@
 
     Bootstrap JS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**
 
-**[FILE]** [base.js](base)
-
-    The main JS file for the game.
-
-
+&nbsp;
 
 ## css/
 
