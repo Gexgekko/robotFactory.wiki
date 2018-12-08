@@ -4,6 +4,10 @@
 
 &nbsp;
 
-**[OBJ]** [baseConfig](baseconfig)
+**[OBJ]** [baseConfig](baseConfig)
 
     Base configuration applied on loading game.
+
+**[OBJ]** [baseSave](baseSave)
+
+    Base save configuration applied when no previous save exists.
