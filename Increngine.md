@@ -2,44 +2,35 @@
 
 This is a list of files that work together to make the engine
 
-### /
+## /
 
-<dl>
 
-<dt>[FILE] [index.html](indexfile.html)</dt>
+**[FILE]** [index.html](indexfile.html)
 
-<dd>The index where the game is displayed.</dd>
+    The index where the game is displayed.
 
-</dl>
+## js/
 
-### js/
+**[FILE]** [jquery.min.js](https://api.jquery.com/)
 
-<dl>
+    The JQuery JS file. Can't be deleted as engine runs on it.
 
-<dt>[FILE] [jquery.min.js](https://api.jquery.com/)</dt>
+**[FILE]** [bootstrap.min.js](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
-<dd>The JQuery JS file. Can't be deleted as engine runs on it.</dd>
+    Bootstrap JS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**
 
-<dt>[FILE] [bootstrap.min.js](https://getbootstrap.com/docs/4.1/getting-started/introduction/)</dt>
+**[FILE]** [base.js](basejs.html)
 
-<dd>Bootstrap JS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**</dd>
+    The main JS file for the game.
 
-<dt>[FILE] [base.js](basejs.html)</dt>
 
-<dd>The main JS file for the game.</dd>
 
-</dl>
+## css/
 
-### css/
+**[FILE]** [bootstrap.min.css](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
-<dl>
+    Bootstrap CSS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**
 
-<dt>[FILE] [bootstrap.min.css](https://getbootstrap.com/docs/4.1/getting-started/introduction/)</dt>
+**[FILE]** [fontawesome.css](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use)
 
-<dd>Bootstrap CSS file. It can be deleted if you dont use Bootstrap. **Warning: Theme engine runs on Bootstrap!**</dd>
-
-<dt>[FILE] [fontawesome.css](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use)</dt>
-
-<dd>The Font-Awesome CSS file. It can be deleted but **unit Icon uses it**</dd>
-
-</dl>
+    The Font-Awesome CSS file. It can be deleted but **unit Icon uses it**
