@@ -11,3 +11,7 @@
 **[OBJ]** [baseSave](baseSave)
 
     Base save configuration applied when no previous save exists.
+
+**[OBJ]** [save](save)
+
+    This is the saved game.
