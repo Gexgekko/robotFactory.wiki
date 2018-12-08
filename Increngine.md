@@ -1,6 +1,12 @@
 # Starting point
 
-This is a list of files that work together to make the engine
+### This is a list of files that work together to make the engine
+
+#### Legend
+  * **[FILE]** means it's a file.
+  * **[VAR]** means it's a variable. Can be accessed as "variableName".
+  * **[OBJ]** means it's an object. Can be accessed as "objectName".
+  * **[PROP]** means it's an object property. Can be accessed as objectName.property, objectName["property"] or objectName[_expression_]
 
 ## /
 
