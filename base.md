@@ -4,6 +4,6 @@
 
 &nbsp;
 
-**[VAR]** [baseConfig](baseconfig)
+**[OBJ]** [baseConfig](baseconfig)
 
     The base configuration that applies when there's no previous save
