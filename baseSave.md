@@ -20,13 +20,13 @@
 
     The amount of units you get each second because of buying builds.
 
-**[PROP]** unitsPerBuild
+**[PROP]** unitsPerBuilding
 
     The amount of units you get each second for each build. The index indicates which build is applying that amount.
 
     unitsPerBuild = [1, 3, 2] means that Build 0 is giving you 1u/s, Build 2 is giving 3u/s and Build 3 is giving 2u/s
 
-**[PROP]** saveBuilds
+**[PROP]** savedBuildings
 
     The amount of builds you have of each type.
 	saveBuilds = [10, 8, 6] means you have 10 of Build 0, 8 of Build 2 and 6 of Build 3

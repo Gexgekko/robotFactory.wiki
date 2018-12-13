@@ -9,3 +9,5 @@
     * [baseSave](baseSave)
 
     * [save](save)
+
+    * [buildings](buildings)

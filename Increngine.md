@@ -7,6 +7,8 @@
   * **[VAR]** means it's a variable. Can be accessed as "variableName".
   * **[OBJ]** means it's an object. Can be accessed as "objectName".
   * **[PROP]** means it's an object property. Can be accessed as objectName.property, objectName["property"] or objectName[_expression_]
+  * **[FOLDER]** means it's a folder.
+
 
 &nbsp;
 
@@ -16,6 +18,10 @@
 **[FILE]** [index.html](index)
 
     The index where the game is displayed.
+
+**[FOLDER]** webfonts
+
+    This folder contains all the fonts that Font-Awesome uses when it can't use the CDN. Right now it contains only the needed files for robotFactory.
 
 &nbsp;
 
@@ -45,7 +51,7 @@
 
     **Warning: Theme engine uses Bootstrap for interface and themes!**
 
-**[FILE]** [fontawesome.css](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use)
+**[FILE]** [all.min.css](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use)
 
     The Font-Awesome CSS file.
 

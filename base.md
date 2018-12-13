@@ -15,3 +15,7 @@
 **[OBJ]** [save](save)
 
     This is the saved game.
+
+**[OBJ]** [buildings](buildings)
+
+    The list of things you buy to get units per second.

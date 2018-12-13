@@ -16,7 +16,7 @@
 
     In robotFactory I use Font-Awesome icon.
 
-**[PROP]** buildsToUnlockNext
+**[PROP]** buildingsToUnlockNext
 
     The quantity of builds of the same type you must own to unlock the next tier.
 
